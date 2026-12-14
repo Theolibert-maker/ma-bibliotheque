@@ -26,7 +26,10 @@ export default async function BookPage(props: BookPageProps) {
       <BookMeta author={book.author} createdAt={book.createdAt} />
       <p className="mt-6 whitespace-pre-line">{book.summary}</p>
       <div className="mt-8 flex items-center gap-4">
-        <Link href={`/books/${book.id}/edit`} className="rounded border border-zinc-900 px-4 py-2 font-semibold hover:bg-zinc-100">
+        <Link
+          href={`/books/${book.id}/edit`}
+          className="rounded border border-zinc-900 px-4 py-2 font-semibold hover:bg-zinc-100"
+        >
           Modifier
         </Link>
         <form action={deleteBook.bind(null, book.id)}>

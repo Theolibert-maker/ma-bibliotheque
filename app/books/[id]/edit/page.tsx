@@ -21,7 +21,11 @@ export default async function EditBookPage(props: EditBookPageProps) {
   return (
     <>
       <h1 className="text-3xl font-bold">Modifier « {book.title} »</h1>
-      <BookForm action={updateBook.bind(null, book.id)} submitLabel="Enregistrer" book={book} />
+      <BookForm
+        action={updateBook.bind(null, book.id)}
+        submitLabel="Enregistrer"
+        book={book}
+      />
     </>
   );
 }
