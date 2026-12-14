@@ -13,11 +13,11 @@ export default function Header() {
               Accueil
             </Link>
           </li>
-             <li>
+          <li>
             <Link href="/books/new" className="hover:underline">
               Ajouter un livre
             </Link>
-            </li>
+          </li>
         </ul>
       </nav>
     </header>
