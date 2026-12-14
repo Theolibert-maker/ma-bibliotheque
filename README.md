@@ -1,4 +1,4 @@
-# Nom de l'application
+# Ma Bibliothèque
 
 Application Next.js + Tailwind CSS + Drizzle ORM + PostgreSQL.
 
