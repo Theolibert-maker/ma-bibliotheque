@@ -9,10 +9,15 @@ export default function Header() {
         </Link>
         <ul className="flex gap-4">
           <li>
-            <Link href="/books/new" className="hover:underline">
+            <Link href="/" className="hover:underline">
               Accueil
             </Link>
           </li>
+             <li>
+            <Link href="/books/new" className="hover:underline">
+              Ajouter un livre
+            </Link>
+            </li>
         </ul>
       </nav>
     </header>
